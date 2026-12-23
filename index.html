@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>David Ponce | Digital Media Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- Navigation Menu -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#top" class="nav-brand">David Ponce</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Header & Introduction -->
+  <header id="about" class="site-header">
+    <div class="container">
+      <h1>David Ponce</h1>
+      <p class="subtitle">Digital Media &amp; Visual Arts</p>
+      <p class="intro">
+        A collection of digital illustrations, collages, motion studies, and interactive coursework.
+      </p>
+    </div>
+  </header>
+
+  <!-- Main Gallery Section -->
+  <main id="gallery" class="container">
+    <h2 class="section-title">Selected Works</h2>
+
+    <div class="gallery-grid">
+      <!-- Project 1: Image -->
+      <article class="project-card">
+        <div class="media-wrapper">
+          <img
+            src="images/Vectorlogo.jpg"
+            alt="Vector Design assignment artwork"
+            class="gallery-image"
+          >
+        </div>
+        <div class="project-info">
+          <h3>Vector Design</h3>
+          <p>Original vector illustration exploring clean paths, geometry, and bold color palettes.</p>
+        </div>
+      </article>
+
+      <!-- Project 2: Image -->
+      <article class="project-card">
+        <div class="media-wrapper">
+          <img
+            src="images/Digital Colllage.jpg"
+            alt="Digital Collage assignment artwork"
+            class="gallery-image"
+          >
+        </div>
+        <div class="project-info">
+          <h3>Digital Collage</h3>
+          <p>A layered composition combining photography, texture, and blending techniques.</p>
+        </div>
+      </article>
+
+      <!-- Project 3: Video -->
+      <article class="project-card">
+        <div class="media-wrapper">
+          <video class="gallery-video" controls muted playsinline>
+            <source src="media/Artist Video Presentation.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="project-info">
+          <h3>Video Presentation</h3>
+          <p>Edited video presentation combining visual storytelling, pacing, and sound.</p>
+        </div>
+      </article>
+
+      <!-- Project 4: Video -->
+      <article class="project-card">
+        <div class="media-wrapper">
+          <video class="gallery-video" controls muted playsinline>
+            <source src="media/Screen_Recording_2026-11-13 (1).mp4" type="video/quicktime">
+            <source src="media/Screen_Recording_2026-11-13 (1).mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="project-info">
+          <h3>Processing</h3>
+          <p>Recorded screen capture of generative art and interactive visuals created with code.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 David Ponce &bull; <a href="mailto:dponce18c@example.com">dponce18c@example.com</a></p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Overlay (For enlarging images) -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close enlarged image">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-caption">
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
